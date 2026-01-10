@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Admin Dashboard</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main>
+            <div class="sidebar">
+                <nav class="menu">
+                    <ul>
+                        <li class="tab selected icon-button">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <rect x="3" y="3" width="8" height="8" rx="2"/>
+                                <rect x="13" y="3" width="8" height="8" rx="2"/>
+                                <rect x="3" y="13" width="8" height="8" rx="2"/>
+                                <rect x="13" y="13" width="8" height="8" rx="2"/>
+                            </svg>
+                            <span>Projects</span>
+                        </li>
+                        <li class="tab icon-button">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <path d="M9 6h11"/>
+                                <path d="M9 12h11"/>
+                                <path d="M9 18h11"/>
+                                <path d="M4 6l1.5 1.5L8 5"/>
+                            </svg>
+                            <span>Tasks</span>
+                        </li>
+                        <li class="tab icon-button">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <circle cx="12" cy="8" r="4"/>
+                                <path d="M4 20c0-4 4-6 8-6s8 2 8 6"/>
+                            </svg>
+                            <span>Users</span>
+                        </li>
+                        <li class="tab icon-button">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <path d="M21 15a4 4 0 0 1-4 4H7l-4 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/>
+                            </svg>
+                            <span>Messages</span>
+                        </li>
+                        <li class="tab icon-button">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="3"/>
+                                <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 0 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 0 1-4 0v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3a2 2 0 0 1 0-4h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.9.3 1.7 1.7 0 0 0 1-1.5V3a2 2 0 0 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1a2 2 0 0 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.5 1H21a2 2 0 0 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>
+                            </svg>
+                            <span>Settings</span>
+                        </li>
+                        <li class="tab icon-button">
+                            <svg class="icon" viewBox="0 0 24 24">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M9.5 9a2.5 2.5 0 1 1 4.5 1.5c-.6.7-1.5 1.1-1.5 2"/>
+                                <circle cx="12" cy="17" r="1"/>
+                            </svg>
+                            
+                            <span>Help</span>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <header class="header">
+                <div class="logo">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"
+                    role="img" aria-label="Admin Dashboard Logo">
+                        <!-- Grid blocks -->
+                        <rect x="12" y="12" width="8" height="8" rx="2" />
+                        <rect x="22" y="12" width="8" height="8" rx="2" />
+                        <rect x="12" y="22" width="8" height="8" rx="2" />
+                        <!-- Active / focus block -->
+                        <rect x="22" y="22" width="14" height="14" rx="3" />
+                    </svg>
+
+                    <h1>Admin</h1>
+                </div>
+                <div class="tools">
+                    <p class="greeting">Good Morning, Sai</p>
+                    <div class="search">
+                        <label for="search">
+                            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="11" cy="11" r="7"/>
+                                <path d="M21 21l-4.3-4.3"/>
+                            </svg>
+                        </label>
+                        <input type="search" id="search" placeholder="search...">
+                    </div>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="3" y="3" width="18" height="18" rx="4"/>
+                        <path d="M12 8v8"/>
+                        <path d="M8 12h8"/>
+                    </svg>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7"/>
+                        <path d="M13.7 22a2 2 0 0 1-3.4 0"/>
+                    </svg>
+                    <img class="pfp" src="assets/Images/pfp/pfp-main.png" alt="User profile picture">
+                </div>
+            </header>
+            <div class="content">
+                <section class="projects">
+                    <h2>My Projects</h2>
+                    <div class="card-container">
+                        <div class="card">
+                            <h3 class="title">Sign Up Form</h3>
+                            <img class="thumbnail" src="./assets/Images/project-thumbnail/signup-form.png" alt="Project sign up form thumbnail">
+                            <p class="description">
+                                A static sign-up form page built using semantic HTML and modern CSS, based on a provided design reference. 
+                                The project focuses on layout structuring, form styling, and visual validation states without relying on JavaScript.
+                                This is not a real service and does not perform actual account creation.
+                            </p>
+                            <a href="https://sai-eshwar-supreet.github.io/sign-up-form/">View</a>
+                        </div>
+                        <div class="card">
+                            <h3 class="title">Web Calculator</h3>
+                            <img class="thumbnail" src="./assets/Images/project-thumbnail/web-calculator.png" alt="Web calculator thumbnail">
+                            <p class="description">
+                                A browser-based calculator built with vanilla HTML, CSS, and JavaScript.
+                                This project focusses on explicit state management using js objects, predictable UI behavior, and clear separation between logic and presentation.
+                            </p>
+                            <a href="https://sai-eshwar-supreet.github.io/web-calculator/">View</a>
+                        </div>
+                        <div class="card">
+                            <h3 class="title">Etch a Sketch</h3>
+                            <img class="thumbnail" src="./assets/Images/project-thumbnail/etch-a-sketch.png" alt="Etch a sketch thumbnail">
+                            <p class="description">
+                                A browser-based Etch-A-Sketch drawing app built with vanilla HTML, CSS, and JavaScript. 
+                                Users can draw on a dynamic grid using multiple paint modes, adjust grid density, and 
+                                clear the canvas — all without any external libraries.
+                            </p>
+                            <a href="https://sai-eshwar-supreet.github.io/etch-a-sketch/">View</a>
+                        </div>
+                        <div class="card">
+                            <h3 class="title">Rock-Paper-Scissors</h3>
+                            <img class="thumbnail" src="./assets/Images/project-thumbnail/rps.png" alt="Rock, Paper, Scissors thumbnail">
+                            <p class="description">
+                                A classic Rock–Paper–Scissors game built as part of The Odin Project’s Foundations course.
+                            </p>
+                            <a href="https://sai-eshwar-supreet.github.io/rock-paper-scissors/">View</a>
+                        </div>
+                        <div class="card">
+                            <h3 class="title">Landing Page</h3>
+                            <img class="thumbnail" src="./assets/Images/project-thumbnail/landing-page.png" alt="Landing page thumbnail">
+                            <p class="description">
+                                A satirical, lore-driven landing page themed around Aether’s search for Lumine from Genshin Impact. 
+                                Originally built as part of The Odin Project’s Foundations course, this project was extended with a 
+                                custom narrative, character-based reports, and a light in-universe investigation theme.
+                            </p>
+                            <a href="https://sai-eshwar-supreet.github.io/Landing-page/">View</a>
+                        </div>
+                        <div class="card">
+                            <h3 class="title">Odin Recipes</h3>
+                            <img class="thumbnail" src="./assets/Images/project-thumbnail/odin-recipes.png" alt="Odin recipes thumbnail">
+                            <p class="description">
+                                A simple recipe website built as part of The Odin Project’s Foundations course.
+                                The project focuses on basic HTML structure, linking between pages, and organizing content cleanly.
+                            </p>
+                            <a href="https://sai-eshwar-supreet.github.io/odin-recipes/">View</a>
+                        </div>
+                        <div class="card">
+                            <h3 class="title">Humanity.Inc</h3>
+                            <img class="thumbnail" src="./assets/Images/project-thumbnail/humanity-inc.png" alt="Caged humanity thumbnail">
+                            <p class="description">
+                                A first-person simulation where you run a futuristic megastore designed for one purpose: keeping humans happy.
+                            </p>
+                            <a href="https://humanityinc.itch.io/humanityinc">View</a>
+                        </div>
+                        <div class="card">
+                            <h3 class="title">The Looping Ghost</h3>
+                            <img class="thumbnail" src="./assets/Images/project-thumbnail/the-looping-ghost.png" alt="The looping ghost thumbnail">
+                            <p class="description">
+                                A puzzle platformer game made as a part of GMTK game jam 2025 on the theme "LOOPS".
+                            </p>
+                            <a href="https://neerajrawat.itch.io/the-looping-ghost">View</a>
+                        </div>
+                        <div class="card">
+                            <h3 class="title">Quirky of Diceville</h3>
+                            <img class="thumbnail" src="./assets/Images/project-thumbnail/qod.png" alt="Quirky of Diceville thumbnail">
+                            <p class="description">
+                                A whimsical dice-platformer about color, puzzles, and regaining identity.
+                            </p>
+                            <a href="https://saieshwarsupreet.itch.io/quirky-of-diceville">View</a>
+                        </div>
+                    </div>
+                </section>
+                <section>
+                    <h2>Announcements</h2>
+                    <div class="card">
+                        <div class="announcement">
+                            <h4 class="title">Site Maintenance</h4>
+                            <p class="description">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur voluptatem sed nobis, 
+                                voluptate ipsam architecto laborum assumenda excepturi iste minima accusantium, corrupti quam. 
+                                Iste nesciunt dicta rem quas laboriosam. Doloribus?
+                            </p>
+                        </div>
+                        <div class="announcement">
+                            <h4 class="title">Community Share Day</h4>
+                            <p class="description">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque soluta rerum ab dolorum at praesentium minus. 
+                                Vero iure, officia voluptates consequatur nihil illo, officiis consequuntur reprehenderit repellat voluptas explicabo 
+                                sint!
+                            </p>
+                        </div>
+                        <div class="announcement">
+                            <h4 class="title">Updated Privacy Policy</h4>
+                            <p class="description">
+                                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ea asperiores possimus laborum et quibusdam? 
+                                Facilis atque asperiores consequuntur officiis, necessitatibus facere laborum eius debitis aliquam animi 
+                                beatae officia saepe quod!
+                            </p>
+                        </div>
+                    </div>
+                </section>
+                <section class="trending">
+                    <h2>Trending</h2>
+                    <div class="card">
+                        <div class="trend-embed">
+                            <img class="pfp" src="./assets/Images/pfp/pfp-humanity-inc.png" alt="Humanity Inc. profile picture">
+                            <p class="project-name">Humanity.Inc</p>
+                        </div>
+                        <div class="trend-embed">
+                            <img class="pfp" src="./assets/Images/pfp/pfp-the-looping-ghost.png" alt="Sign up form profile picture">
+                            <p class="project-name">Looping Ghost</p>
+                        </div>
+                        <div class="trend-embed">
+                            <img class="pfp" src="./assets/Images/pfp/pfp-signup-form.png" alt="Sign up form profile picture">
+                            <p class="project-name">Sign Up Form</p>
+                        </div>
+                        <div class="trend-embed">
+                            <img class="pfp" src="./assets/Images/pfp/pfp-landing-page.png" alt="Sign up form profile picture">
+                            <p class="project-name">Landing page</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </body>
+</html>
